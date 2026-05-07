@@ -39,8 +39,10 @@ while True:
             print("Opção inválida!")
  
 print("\n=== RESUMO DOS EMPRÉSTIMOS ===")
-print(f"Romance: {romance}")
-print(f"Aventura: {aventura}")
-print(f"História: {historia}")
-print(f"Total: {romance + aventura + historia}")
+
+print(f"Usuário  : {nome}") 
+print(f"Romance  : {romance}")
+print(f"Aventura : {aventura}")
+print(f"História : {historia}")
+print(f"Total    : {romance + aventura + historia}")
  
